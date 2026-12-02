@@ -1,0 +1,16 @@
+# Task 1 runtime dependencies
+# You very likely already have torch/torchvision/pillow/pandas/numpy from your ResNet18 run.
+# Install whatever you are missing, e.g.:
+#   pip install -r requirements_task1.txt
+#
+# CPU-only is fine for extraction; a GPU just makes it ~10x faster.
+
+torch>=2.1
+torchvision>=0.16
+transformers>=4.36
+huggingface_hub>=0.20
+pillow>=10.0
+pandas>=2.0
+pyarrow>=14.0
+numpy>=1.24
+tqdm>=4.66
