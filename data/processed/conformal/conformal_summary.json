@@ -1,0 +1,25 @@
+{
+  "alpha": 0.1,
+  "n_combos": 36,
+  "n_thresholds": 144,
+  "budgets": [
+    "20",
+    "all"
+  ],
+  "variants": [
+    "boundary",
+    "no_margin"
+  ],
+  "gates": [
+    "G1 PASS [fold A] calibration disjoint from adaptation+dev (985 groups)",
+    "G1 PASS [fold B] calibration disjoint from adaptation+dev (962 groups)",
+    "G1 PASS [fold C] calibration disjoint from adaptation+dev (951 groups)"
+  ],
+  "gate_pass": 1,
+  "mean_vacuity_cal": 0.018,
+  "mean_set_size_cal": 3.167,
+  "nonconformity": "1 - S_c(x); S_c = task5 squared-cosine score (reused)",
+  "threshold_rule": "\u03c4_c = \u2308(1-\u03b1)(n_c+1)\u2309-th order stat of class-c nonconformity; saved as tau__{combo} (canonical); \u03b8_c=1-\u03c4_c saved as theta__{combo} (display)",
+  "decision_rule": "conforms to c \u21d4 (1-S_c(x)) \u2264 \u03c4_c  [nonconformity form \u2014 exact; avoids 1-(1-s) ULP loss]",
+  "seconds": 0.4
+}

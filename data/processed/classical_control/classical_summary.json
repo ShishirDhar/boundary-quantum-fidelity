@@ -1,0 +1,26 @@
+{
+  "n_models": 36,
+  "variants": [
+    "boundary",
+    "no_margin"
+  ],
+  "budgets": [
+    "20",
+    "all"
+  ],
+  "hyperparams": {
+    "mT": 0.1,
+    "mH": 0.03,
+    "etaH": 1.0,
+    "T": 0.1,
+    "lrs": [
+      0.003,
+      0.01,
+      0.03
+    ],
+    "max_steps": 1000,
+    "queries_per_class": 2
+  },
+  "seed_V": 31415,
+  "note": "untrained_dev_f1 is the \u03c6=0 squared-cosine kernel (\u00a78.1)"
+}

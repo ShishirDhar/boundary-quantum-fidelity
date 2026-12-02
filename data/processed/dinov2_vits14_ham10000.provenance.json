@@ -1,0 +1,28 @@
+{
+  "repo_id": "facebook/dinov2-small",
+  "revision_requested": "ed25f3a31f01632728cabb09d1542f84ab7b0056",
+  "revision_resolved_commit": "ed25f3a31f01632728cabb09d1542f84ab7b0056",
+  "weights_sha256": {
+    "model.safetensors": "ae1e99fcefd534ed978cdeb8326f08030c96e28b7a81ffcbc98a857c84d14be1"
+  },
+  "model_type": "Dinov2Model",
+  "hidden_size": 384,
+  "patch_size": 14,
+  "image_size": 224,
+  "image_mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "image_std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "augmentation": "NONE (frozen encoder, eval mode, no_grad)",
+  "class_token_source": "last_hidden_state[:, 0, :] (raw, not L2-normalized)",
+  "torch_version": "2.15.0+cu132",
+  "transformers_version": "5.24.0",
+  "extraction_timestamp_utc": "2026-11-24T10:32:45Z",
+  "provenance_repaired_utc": "2026-11-25T03:00:56Z"
+}

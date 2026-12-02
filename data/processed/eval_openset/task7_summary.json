@@ -1,0 +1,19 @@
+{
+  "alpha": 0.1,
+  "n_boot": 2000,
+  "n_report_rows": 54,
+  "n_bootstrap_cis": 36,
+  "gates": [
+    "G1 PASS [fold A] test disjoint from adapt+dev+cal+aux (1486 test groups)",
+    "G1 PASS [fold B] test disjoint from adapt+dev+cal+aux (2239 test groups)",
+    "G1 PASS [fold C] test disjoint from adapt+dev+cal+aux (2323 test groups)",
+    "G3 PASS decision in nonconformity form (1-S)\u2264\u03c4 (matches Task 6 fix)",
+    "G4 PASS score via task5.score_all + same PCA projection (G5 in Task 6 guide)"
+  ],
+  "gate_pass": 1,
+  "primary_endpoint": "boundary-trained unknown rejection rate (mean over seeds)",
+  "primary_value": 0.0287,
+  "trained_vs_untrained_delta": -0.0032,
+  "boundary_vs_nomargin_delta": -0.0019,
+  "seconds": 1.6
+}

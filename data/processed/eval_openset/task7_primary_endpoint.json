@@ -1,0 +1,61 @@
+{
+  "boundary_trained_unknown_rejection": [
+    {
+      "fold": "A",
+      "B": "20",
+      "mean": 0.05614035087719298,
+      "std": 0.022497525218329054,
+      "min": 0.03508771929824561,
+      "max": 0.0935672514619883
+    },
+    {
+      "fold": "A",
+      "B": "all",
+      "mean": 0.04678362573099415,
+      "std": NaN,
+      "min": 0.04678362573099415,
+      "max": 0.04678362573099415
+    },
+    {
+      "fold": "B",
+      "B": "20",
+      "mean": 0.01068062827225131,
+      "std": 0.008357306780831377,
+      "min": 0.0010471204188481676,
+      "max": 0.01780104712041885
+    },
+    {
+      "fold": "B",
+      "B": "all",
+      "mean": 0.023036649214659685,
+      "std": NaN,
+      "min": 0.023036649214659685,
+      "max": 0.023036649214659685
+    },
+    {
+      "fold": "C",
+      "B": "20",
+      "mean": 0.016508538899430738,
+      "std": 0.015351266466930457,
+      "min": 0.0,
+      "max": 0.03795066413662239
+    },
+    {
+      "fold": "C",
+      "B": "all",
+      "mean": 0.030360531309297913,
+      "std": NaN,
+      "min": 0.030360531309297913,
+      "max": 0.030360531309297913
+    }
+  ],
+  "mean_over_all": 0.0287,
+  "trained_vs_untrained_delta_mean": -0.0032,
+  "trained_vs_untrained_ci_lo_mean": -0.0121,
+  "trained_vs_untrained_ci_hi_mean": 0.0052,
+  "boundary_vs_nomargin_delta_mean": -0.0019,
+  "boundary_vs_nomargin_ci_lo_mean": -0.008,
+  "boundary_vs_nomargin_ci_hi_mean": 0.0041,
+  "alpha": 0.1,
+  "n_boot": 2000
+}

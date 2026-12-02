@@ -1,0 +1,130 @@
+{
+  "seed": 20261117,
+  "fold_table": {
+    "A": {
+      "known": [
+        "NV",
+        "MEL",
+        "BCC",
+        "AKIEC"
+      ],
+      "aux": "BKL",
+      "test_unknown": [
+        "DF",
+        "VASC"
+      ]
+    },
+    "B": {
+      "known": [
+        "NV",
+        "MEL",
+        "BCC",
+        "DF"
+      ],
+      "aux": "VASC",
+      "test_unknown": [
+        "AKIEC",
+        "BKL"
+      ]
+    },
+    "C": {
+      "known": [
+        "NV",
+        "MEL",
+        "AKIEC",
+        "VASC"
+      ],
+      "aux": "DF",
+      "test_unknown": [
+        "BCC",
+        "BKL"
+      ]
+    }
+  },
+  "known_ratios": [
+    0.5,
+    0.15,
+    0.15,
+    0.2
+  ],
+  "aux_ratios": [
+    0.7,
+    0.3
+  ],
+  "group_key": "lesion_id",
+  "patient_level_independence": "UNVERIFIED (HAM10000 has partial patient_id; grouped by lesion_id)",
+  "prespecified_image_rule": "lexicographically smallest image_id in the group (deterministic)",
+  "episodes": [
+    {
+      "fold": "A",
+      "known": [
+        "NV",
+        "MEL",
+        "BCC",
+        "AKIEC"
+      ],
+      "aux": "BKL",
+      "test_unknown": [
+        "DF",
+        "VASC"
+      ],
+      "tail": [
+        "AKIEC",
+        "BCC"
+      ],
+      "head": [
+        "MEL",
+        "NV"
+      ]
+    },
+    {
+      "fold": "B",
+      "known": [
+        "NV",
+        "MEL",
+        "BCC",
+        "DF"
+      ],
+      "aux": "VASC",
+      "test_unknown": [
+        "AKIEC",
+        "BKL"
+      ],
+      "tail": [
+        "DF",
+        "BCC"
+      ],
+      "head": [
+        "MEL",
+        "NV"
+      ]
+    },
+    {
+      "fold": "C",
+      "known": [
+        "NV",
+        "MEL",
+        "AKIEC",
+        "VASC"
+      ],
+      "aux": "DF",
+      "test_unknown": [
+        "BCC",
+        "BKL"
+      ],
+      "tail": [
+        "VASC",
+        "AKIEC"
+      ],
+      "head": [
+        "MEL",
+        "NV"
+      ]
+    }
+  ],
+  "gates": {
+    "hard_pass": true,
+    "reports": []
+  },
+  "note": "B-subsampling (B in {5,20,all}, seeds {11,23,37,53,71}) happens at training time (Task 5); manifest carries the full adaptation role."
+}
