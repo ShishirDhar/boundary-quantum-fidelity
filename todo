@@ -1,1 +1,9 @@
-AUROC .96
+- Get stuff to AUROC .96
+- Test if DinoV2 is the main bottleneck
+    - 384 dims enough?
+    - is the main loss of minority dataset identificaion issue coming from here?
+- class incremental learning
+- tsne for pcs and lda
+- confusion matrix, figures (accuracy auroc etc)
+- trained encoder feature extraction
+- think about a change in qscope
